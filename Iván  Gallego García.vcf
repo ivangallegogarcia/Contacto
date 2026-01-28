@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 26.2//EN
+N:Gallego García;Iván ;;;
+FN:Iván  Gallego García
+ORG:E-80\, S.A. Construccion y Control ;
+EMAIL;type=INTERNET;type=WORK;type=pref:e80ivan@e80.es
+TEL;type=CELL;type=VOICE;type=pref:630 855 723
+X-SOCIALPROFILE;type=linkedin:http://www.linkedin.com/in/http%3A//linkedin.com/in/iv%C3%A1n-gallego-garc%C3%ADa
+item1.URL;type=pref:https://e80.es
+item1.X-ABLabel:_$!<HomePage>!$_
+END:VCARD
